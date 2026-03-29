@@ -1,8 +1,15 @@
 # QuantumWalkOptimizationAlgorithm_TSP
 
-This repository is a public reference entry for a private research project on a Quantum Walk Optimization Algorithm (QWOA) for the Travelling Salesperson Problem (TSP) using permutation encoding.
+This repository is a public reference entry for a private research project on a **quantum walk optimization algorithm (QWOA)** for the **travelling salesperson problem (TSP)** using permutation encoding, developed alongside improvements and fixes to the existing QWOA implementation for **portfolio optimization**.
 
-The implementation is not publicly hosted here. The project was developed during my research work at Fraunhofer Institute for Cognitive Systems IKS in Munich and maintained on Fraunhofer's internal GitLab infrastructure.
+The implementation is not publicly hosted here. The project was developed during my research work at the Fraunhofer Institute for Cognitive Systems IKS in Munich and maintained on Fraunhofer's internal GitLab infrastructure.
 
 This repository is intentionally kept minimal and does not contain the source code.
 
+---
+
+*Defne Tolun, Research Assistant  
+Fraunhofer Institute for Cognitive Systems IKS  
+Department of Quantum Computing  
+Munich, Germany  
+March 2026*
