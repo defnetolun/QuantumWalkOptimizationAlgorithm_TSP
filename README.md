@@ -8,8 +8,9 @@ This repository is intentionally kept minimal and does not contain the source co
 
 ---
 
-*Defne Tolun, Research Assistant  
-Fraunhofer Institute for Cognitive Systems IKS  
+*Defne Tolun
+Research Assistant 
 Department of Quantum Computing  
+Fraunhofer Institute for Cognitive Systems IKS 
 Munich, Germany  
 March 2026*
